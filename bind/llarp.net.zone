@@ -1,6 +1,6 @@
 $TTL	3600
 @	IN	SOA	ns1 ns2 (
-    2025120600 ; Serial
+    2026112918 ; Serial
     3600 ; Refresh [1h]
     600 ; Retry [10m]
     600 ; Expire [1d]
@@ -14,6 +14,12 @@ $TTL	3600
 default._domainkey  IN  TXT ( "v=DKIM1; h=sha256; k=rsa; "
   "p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtlrLHynPbLVWje2TqCX9EQrbdur7/wTU24O9Emi0Q27ebCIubBeHeeS75Dv0acqIkZqpZyog14TXP527LuQfu9d+eYyQ+VwHngqGgApi0FmR72jlc61uzBlt33ojtIiXOKWcVQ2tSmHyrD/uSRkptHg7y+eyHQtYBe6Y+n0p4oLSVJtK+AbKYzxCseO8ikKDH2slSou09/qsnG"
   "xlSuZa5xBjfWbWEep2dzl7Bf/pze5/PjOYpJMRa+DmRwxQ6LskgaUMY/GOM2XiBk4zudxrGU4tY5AnKBGHmN/UdDUwUUiHDUBKhddUj5hWss60gg9eKVG56t4tKS2QYBkOu5mfaQIDAQAB")
+
+default2._domainkey     IN      TXT     ( "v=DKIM1; h=sha256; k=rsa; s=email; "
+"p=MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAw0K16lE8DsGJYKNH64sMxiaj684b0vn76GsKeJcVCWoinLWVGR0+K2BCrbwP+viLOF3ON4nN85IphhOZmAEwGi4eBqfJds0WkbiB2dh1r9s/dMHR/1NXs0NwkkBj3w1ftSNTofnVNRHXbFtqJ/yzqV7AIcAXOR2PgTVr+jZOJYr/OJb3ccmxgX21ftW3oRXhwuzkPU7xOXUd7e"
+"IDqjz/ficIMv0CSr6N4I4yZrPPZapIdz9ziMLqjU2f1CFkKTfFOWP5DNLw58eT8qf0UA6OXGUwjLzNS1n94H8ANaKVi0veHQM15jXGmNI5o4/VXOCA2+GPOn4PnrNv/TYBS5XmQEZWd5eeYsy031ya7s21zZZUfsvC9Q37Zoy43xiGULxT2wErfib/u9LGv3QV3iwKgPx4Mr+A+c+yEfGdvnYaLjoNQjO2OzTIp86U7J7rvT7llTvnWn1V"
+"U+NX4toJPtJvHKMxDAVBY0WhUundaovu36/P7pc0wpsr6YZOrEUKqh8xCJQT+E+xdOP/F/RVFUGqG2WOXD3BcybeYMJQGXj6VUf5kFjzBTpGF71N8fA/vKY+st/rMA/blcIFHrUtTrKIQeJ1OlL8C+3DMMgmXJHYA+oSxuZueFDaCZvYDmb2DLXfrFoE/IfvH4ihpwdug9CW9fXyvpyzknTU0fZEwjrd/nUCAwEAAQ==" ) 
+
 @  IN  TXT ( "v=spf1 a:mx.lokinet.io -all" )
 
 ;
