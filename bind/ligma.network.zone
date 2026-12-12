@@ -1,6 +1,6 @@
 $TTL	3600
 @	IN	SOA	ns1 ns2 (
-    2026112918 ; Serial
+    2026121211 ; Serial
     3600 ; Refresh [1h]
     600 ; Retry [10m]
     600 ; Expire [10m]
@@ -34,6 +34,7 @@ ns2  IN  A   23.184.48.86
 incog	IN	A	23.184.48.86
 buyvm	IN	A	198.98.60.169
 hetzner IN	A	178.156.185.109
+romm	IN	A	178.156.185.109
 ovh	IN	A	135.148.44.188
 
 ; ovh			 IN	 AAAA	2604:2dc0:101:200::f17
@@ -42,6 +43,7 @@ ovh	IN	A	135.148.44.188
 incog	IN	AAAA	203:86e6:fdb8:96f8:96d1:6e17:3926:4683
 buyvm	IN	AAAA	202:f827:5e04:cf3d:d6db:d902:afb1:b2ed
 hetzner	IN	AAAA	201:7dc0:1389:b8b3:666c:a06b:481f:bb39
+romm	IN	AAAA	201:7dc0:1389:b8b3:666c:a06b:481f:bb39
 ovh	IN	AAAA	201:f5bf:3d9d:2687:2895:1569:9566:eab9
 
 ; infra
