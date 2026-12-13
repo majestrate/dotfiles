@@ -1,6 +1,11 @@
 #!/bin/bash
 set -x
-src=$(dirname $0)/bind
+zones=$(dirname $0)/named-zonefiles
+src=$zones/bind
+[ -d $zones ] || git clone ssh://github.com/majestrate/named-zonefiles.git $zones
+
+cd $zones ; git pull ; cd -
+
 dst=/var/lib/bind
 
 # if any zone file is not yet in $dst it is a new zone, so named needs a
